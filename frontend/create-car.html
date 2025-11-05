@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create car — My Cars</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">My Cars</a>
+
+            <ul class="nav-tabs">
+                <li><a class="tab" href="index.html">My Cars</a></li>
+                <li><span class="tab is-active">Create Car</span></li>
+            </ul>
+
+            <form class="search" role="search" onsubmit="return false;">
+                <input class="search-form__input" type="search" placeholder="Search is disabled here" disabled />
+                <button type="button" id="btn-search" disabled>Search</button>
+                <button type="button" id="btn-clear" disabled>Clear</button>
+            </form>
+        </nav>
+    </header>
+
+    <main class="page">
+        <aside class="sidebar">
+            <h2>Manage cars</h2>
+            <section class="controls__top">
+                <label for="sortByPower">Sort by engine power (desc)
+                    <input type="checkbox" id="sortByPower" disabled>
+                </label>
+            </section>
+            <hr>
+            <section class="controls__bottom">
+                <button type="button" class="controls__button" id="btn-count" disabled>Count</button>
+                <div class="controls__total">
+                    <span>Total power:</span>
+                    <strong class="controls__total-value" id="total-power">0 hp</strong>
+                </div>
+            </section>
+        </aside>
+
+        <section class="main-content">
+            <form class="form-create" id="createCarForm" novalidate>
+                <h2>Create car</h2>
+
+                <div class="field">
+                    <label for="title">Title *</label>
+                    <input id="title" name="title" type="text" placeholder="Text..." required minlength="2"
+                        maxlength="50" pattern="^[A-Za-zА-Яа-яІіЇїЄє0-9\s\-\.&()\/]+$"
+                        title="Use letters, numbers, spaces and - . & ( ) /" />
+                </div>
+
+                <div class="field">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" rows="5" maxlength="400" placeholder=""></textarea>
+                </div>
+
+                <div class="field">
+                    <label for="expense">Daily expense ($) *</label>
+                    <input id="expense" name="expense" type="number" inputmode="numeric" pattern="[0-9]*" required
+                        min="0" max="100000" step="0.1" value="5"
+                        oninput="this.value = this.value.replace(/[^0-9.]/g, '')" />
+
+                </div>
+
+                <div class="field">
+                    <label for="type">Car type *</label>
+                    <select id="type" name="type" required>
+                        <option value="" selected disabled>Select Type</option>
+                        <option value="sedan">Sedan</option>
+                        <option value="coupe">Coupe</option>
+                        <option value="hatchback">Hatchback</option>
+                        <option value="suv">SUV</option>
+                        <option value="wagon">Wagon</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="btn-save">Submit</button>
+                    <a href="index.html" id="btn-cancel" class="button">Cancel</a>
+                </div>
+
+                <div class="form-alert" aria-live="polite" style="margin-top:12px; display:none;"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>©2025 My Cars</p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

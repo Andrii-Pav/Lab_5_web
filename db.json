@@ -1,0 +1,12 @@
+{
+  "cars": [
+    {
+      "title": "вфів",
+      "description": "фффф",
+      "expense": 5,
+      "type": "sedan",
+      "img": "img/car1.jpg",
+      "id": "1761642505021"
+    }
+  ]
+}
