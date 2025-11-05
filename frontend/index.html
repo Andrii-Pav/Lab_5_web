@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Cars</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="brand">My Cars</a>
+
+            <ul class="nav-tabs">
+                <li><button class="tab is-active" type="button">My Cars</button></li>
+                <!-- Вкладка створення як посилання (видима зверху, як у прикладі) -->
+                <li><a class="tab" href="create-car.html">Create Car</a></li>
+            </ul>
+
+            <form class="search search-form" role="search">
+                <label for="q" class="visually-hidden">Пошук авто</label>
+                <input id="q" class="search-form__input" type="search" placeholder="Введіть марку…" />
+                <button type="submit" id="btn-search">Search</button>
+                <button type="reset" id="btn-clear">Clear</button>
+            </form>
+        </nav>
+    </header>
+
+    <main class="page">
+        <aside class="sidebar">
+            <h2>Manage cars</h2>
+
+            <section class="controls__top">
+                <label for="sortByPower">Sort by Expence
+                    <input type="checkbox" id="sortByPower">
+                </label>
+            </section>
+
+            <hr>
+
+            <section class="controls__bottom">
+                <button type="button" class="controls__button" id="btn-count">Count</button>
+
+                <div class="controls__total">
+                    <span>Total Expence:</span>
+                    <strong class="controls__total-value" id="total-power">$0</strong>
+                </div>
+            </section>
+        </aside>
+
+        <section class="main-content">
+            <div class="cards cars__list">
+
+                <article class="card car-card">
+                    <div class="card__media">
+                        <img class="card__img" src="img/car1.jpg" alt="Mercedes-Benz C-Class (W205)">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title car-card__title">Mercedes-Benz C-Class</h3>
+                        <p class="card__power car-card__power" data-power="248">Power: 248 hp</p>
+                        <p class="card__speed car-card__speed">Max speed: 250 km/h</p>
+
+                        <div class="card__actions">
+                            <a href="edit-car.html" class="btn-edit">Edit</a>
+                            <button type="button" class="btn-remove" disabled>Remove</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card car-card">
+                    <div class="card__media">
+                        <img class="card__img" src="img/car2.jpg" alt="BMW M5 G90">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title car-card__title">BMW M5 G90</h3>
+                        <p class="card__power car-card__power" data-power="335">Power: 335 hp</p>
+                        <p class="card__speed car-card__speed">Max speed: 243 km/h</p>
+
+                        <div class="card__actions">
+                            <a href="edit-car.html" class="btn-edit">Edit</a>
+                            <button type="button" class="btn-remove" disabled>Remove</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card car-card">
+                    <div class="card__media">
+                        <img class="card__img" src="img/car3.jpg" alt="volkswagen arteon">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title car-card__title">volkswagen arteon</h3>
+                        <p class="card__power car-card__power" data-power="523">Power: 523 hp</p>
+                        <p class="card__speed car-card__speed">Max speed: 250 km/h</p>
+
+                        <div class="card__actions">
+                            <a href="edit-car.html" class="btn-edit">Edit</a>
+                            <button type="button" class="btn-remove" disabled>Remove</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card car-card">
+                    <div class="card__media">
+                        <img class="card__img" src="img/car4.jpg" alt="Volvo S60">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title car-card__title">Volvo S60</h3>
+                        <p class="card__power car-card__power" data-power="382">Power: 382 hp</p>
+                        <p class="card__speed car-card__speed">Max speed: 250 km/h</p>
+
+                        <div class="card__actions">
+                            <a href="edit-car.html" class="btn-edit">Edit</a>
+                            <button type="button" class="btn-remove" disabled>Remove</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card car-card">
+                    <div class="card__media">
+                        <img class="card__img" src="img/car5.jpg" alt="Audi RS7">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title car-card__title">Audi RS7</h3>
+                        <p class="card__power car-card__power" data-power="600">Power: 600 hp</p>
+                        <p class="card__speed car-card__speed">Max speed: 305 km/h</p>
+
+                        <div class="card__actions">
+                            <a href="edit-car.html" class="btn-edit">Edit</a>
+                            <button type="button" class="btn-remove" disabled>Remove</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>©2025 My Cars</p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
